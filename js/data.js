@@ -107,6 +107,11 @@ window.DATOS = {
       "concepto": "Snacks",
       "tipo": "variable",
       "categoria": "Alimentación"
+    },
+    {
+      "concepto": "Gustos personales",
+      "tipo": "variable",
+      "categoria": "Ocio"
     }
   ],
   movimientos: [
@@ -264,8 +269,8 @@ window.DATOS = {
     { fecha: "2026-11-04", tipo: "variable", concepto: "Comida fuera", monto: 100 },
     { fecha: "2026-11-05", tipo: "fijo", concepto: "Transporte", monto: 22 },
     { fecha: "2026-11-05", tipo: "variable", concepto: "Despensa", monto: 120 },
-    { fecha: "2026-11-05", tipo: "variable", concepto: "Gastos imprevistos", monto: 22, nota: "Un gasto en transporte para el museo" },
-    { fecha: "2026-11-05", tipo: "variable", concepto: "Snacks", monto: 20 },
+    { fecha: "2026-11-06", tipo: "variable", concepto: "Gastos imprevistos", monto: 22, nota: "Un gasto en transporte para el museo" },
+    { fecha: "2026-11-06", tipo: "variable", concepto: "Snacks", monto: 20 },
     { fecha: "2026-11-07", tipo: "fijo", concepto: "Transporte", monto: 0 },
     { fecha: "2026-11-07", tipo: "variable", concepto: "Despensa", monto: 0 },
     { fecha: "2026-11-07", tipo: "ingreso", concepto: "Apoyo familiar", monto: 0 },
@@ -285,7 +290,7 @@ window.DATOS = {
     { fecha: "2026-11-13", tipo: "variable", concepto: "Transporte a casa", monto: 230 },
     { fecha: "2026-11-13", tipo: "variable", concepto: "Comida fuera", monto: 50 },
     { fecha: "2026-11-13", tipo: "ingreso", concepto: "Apoyo familiar", monto: 1000 },
-    { fecha: "2026-11-14", tipo: "fijo", concepto: "Spotify", monto: 22 },
+    { fecha: "2026-11-14", tipo: "fijo", concepto: "Spotify", monto: 70 },
     { fecha: "2026-11-15", tipo: "fijo", concepto: "Transporte", monto: 0 },
     { fecha: "2026-11-15", tipo: "variable", concepto: "Despensa", monto: 0 },
     { fecha: "2026-11-15", tipo: "ingreso", concepto: "Apoyo familiar", monto: 0 },
@@ -310,27 +315,38 @@ window.DATOS = {
     { fecha: "2026-11-25", tipo: "variable", concepto: "Comida fuera", monto: 45 },
     { fecha: "2026-11-25", tipo: "variable", concepto: "Snacks", monto: 20 },
     { fecha: "2026-11-26", tipo: "fijo", concepto: "Transporte", monto: 22 },
-    { fecha: "2026-11-26", tipo: "fijo", concepto: "Spotify", monto: 40 },
     { fecha: "2026-11-26", tipo: "variable", concepto: "Gastos imprevistos", monto: 175, nota: "Suscripcion de Claude para una tarea" },
     { fecha: "2026-11-27", tipo: "fijo", concepto: "Transporte", monto: 22 },
+    { fecha: "2026-11-27", tipo: "variable", concepto: "Gustos personales", monto: 609 },
+    { fecha: "2026-11-27", tipo: "variable", concepto: "Despensa", monto: 100 },
+    { fecha: "2026-11-27", tipo: "ingreso", concepto: "Beca", monto: 19000 },
+    { fecha: "2026-11-28", tipo: "fijo", concepto: "Transporte", monto: 22 },
+    { fecha: "2026-11-28", tipo: "variable", concepto: "Material escolar", monto: 7999 },
+    { fecha: "2026-11-28", tipo: "variable", concepto: "Gastos imprevistos", monto: 126, nota: "Puntas para tocadiscos de vinilos" },
+    { fecha: "2026-11-29", tipo: "variable", concepto: "Gustos personales", monto: 600 },
+    { fecha: "2026-11-19", tipo: "variable", concepto: "Snacks", monto: 30 },
+    { fecha: "2026-11-30", tipo: "fijo", concepto: "Transporte", monto: 22 },
+
   ],
   totalesPorConcepto: [
-    { tipo: "ingreso",  concepto: "Apoyo familiar",     movimientos: 5,   total: 7450 },
-    { tipo: "ingreso",  concepto: "Pago de préstamo",   movimientos: 1,   total: 150 },
+    { tipo: "ingreso", concepto: "Apoyo familiar",   movimientos: 26, total: 26450 },
+    { tipo: "ingreso", concepto: "Beca",             movimientos: 1,  total: 19000 },
+    { tipo: "ingreso", concepto: "Pago de préstamo", movimientos: 1,  total: 150 },
 
-    { tipo: "fijo",     concepto: "Transporte",         movimientos: 55,  total: 1210 },
-    { tipo: "fijo",     concepto: "Spotify",            movimientos: 3,   total: 136 },
-    { tipo: "fijo",     concepto: "Corte de pelo",      movimientos: 1,   total: 100 },
+    { tipo: "fijo", concepto: "Transporte",          movimientos: 79, total: 1254 },
+    { tipo: "fijo", concepto: "Spotify",             movimientos: 2,  total: 144 },
+    { tipo: "fijo", concepto: "Corte de pelo",       movimientos: 1,  total: 100 },
 
-    { tipo: "variable", concepto: "Despensa",           movimientos: 21,  total: 2304.5 },
-    { tipo: "variable", concepto: "Comida fuera",       movimientos: 20,  total: 1398 },
-    { tipo: "variable", concepto: "Transporte a casa",  movimientos: 6,   total: 1391 },
-    { tipo: "variable", concepto: "Snacks",             movimientos: 13,  total: 372 },
-    { tipo: "variable", concepto: "Gastos imprevistos", movimientos: 6,   total: 261 },
-    { tipo: "variable", concepto: "Café",               movimientos: 5,   total: 136 },
-    { tipo: "variable", concepto: "Material escolar",   movimientos: 2,   total: 67 },
-    { tipo: "variable", concepto: "Pérdidas",           movimientos: 1,   total: 50 },
-    { tipo: "variable", concepto: "Préstamo dado",      movimientos: 1,   total: 50 }
+    { tipo: "variable", concepto: "Material escolar",   movimientos: 3,  total: 8066 },
+    { tipo: "variable", concepto: "Gustos personales",  movimientos: 2,  total: 1209 },
+    { tipo: "variable", concepto: "Transporte a casa",  movimientos: 6,  total: 1391 },
+    { tipo: "variable", concepto: "Comida fuera",       movimientos: 20, total: 1398 },
+    { tipo: "variable", concepto: "Despensa",           movimientos: 42, total: 2404.5 },
+    { tipo: "variable", concepto: "Snacks",             movimientos: 14, total: 402 },
+    { tipo: "variable", concepto: "Gastos imprevistos", movimientos: 7,  total: 387 },
+    { tipo: "variable", concepto: "Café",               movimientos: 5,  total: 136 },
+    { tipo: "variable", concepto: "Pérdidas",           movimientos: 1,  total: 50 },
+    { tipo: "variable", concepto: "Préstamo dado",      movimientos: 1,  total: 50 }
   ],
   fichas: {
     "analisis": {
