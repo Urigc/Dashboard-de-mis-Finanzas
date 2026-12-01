@@ -355,22 +355,26 @@ window.DATOS = {
       "items": [
         {
           "titulo": "Mis gastos fijos pesan más de lo que creía",
-          "texto": "Entre renta, servicios y suscripciones, más de la mitad de lo que entra ya está comprometido antes de que empiece el mes.",
+          "texto": "En especial el de transporte, a pesar de ser un monto menor al dia, el acumulado pesa mucho, si no tuviese beca pegaría mucho en mis ingresos.",
           "evidencia": "kpi-peso-fijos"
         },
         {
           "titulo": "Los gastos hormiga no son tan chicos",
-          "texto": "Café, snacks y transporte pasan desapercibidos uno a uno, pero sumados rivalizan con una despensa completa.",
+          "texto": "Café, snacks y transporte pasan desapercibidos uno a uno, principalmente los snacks, sumados rivalizan con una despensa completa de por lo menos dos semanas.",
           "evidencia": "ch-frecuencia-impacto"
         },
         {
-          "titulo": "El fin de semana es mi punto débil",
-          "texto": "Sábados y domingos concentran la despensa grande, las salidas a comer y el ocio.",
+          "titulo": "Las comidas afuera mantienen montos altos",
+          "texto": "Al tener disponibilidad en mis ingresos, suelo tener la libertad de comer afuera, sin medir el riesgo o sin tomar en cuenta otra alternativas como llevar comida de casa y adjuntar el excedente en ahorros.",
+        },
+        {
+          "titulo": "El fin de semana es mi punto fuerte",
+          "texto": "Sábados y domingos suelen tener los gastos menores de manera regular, pues no soy mucho de salir a diferencia de otras personas.",
           "evidencia": "ch-heatmap-dia"
         },
         {
           "titulo": "Mi ingreso irregular me inquieta",
-          "texto": "Un mes con pocos pagos se nota de inmediato en el saldo, y los gastos fijos no esperan.",
+          "texto": "Un mes con pocos ingresos se nota de inmediato en el saldo, por lo que regularmente en esos contextos suelo tener gastos variables menores o medirme mas en ello.",
           "evidencia": "ch-saldo-acumulado"
         }
       ]
@@ -388,15 +392,15 @@ window.DATOS = {
         },
         {
           "titulo": "Tope de gasto variable diario",
-          "texto": "Mantener el promedio diario por debajo del nivel de mis mejores semanas.",
-          "meta": "190 pesos por día",
+          "texto": "Mantener el promedio diario por debajo del nivel de mis mejores semanas, para asi regular de una mejor manera mis gastos variables.",
+          "meta": "40 pesos por día",
           "plazo": "Próximo trimestre",
           "evidencia": "kpi-variable-diario"
         },
         {
-          "titulo": "Comer fuera dos veces por semana",
+          "titulo": "Comer fuera la menor cantida de veces por semana",
           "texto": "Cambiar parte de las comidas fuera de casa por cocinar en casa, fue uno de mis gastos fuertes en variables.",
-          "meta": "2 salidas por semana",
+          "meta": "2 salidas por semana max",
           "plazo": "Un mes de prueba",
           "evidencia": "ch-mes-vs-mes"
         },
@@ -411,16 +415,31 @@ window.DATOS = {
     },
     "aprendizajes": {
       "titulo": "¿Qué aprendí?",
-      "subtitulo": "Conclusiones del ejercicio de registrar y analizar",
+      "subtitulo": "Conclusiones del ejercicio de registrar y analizar mis cuentas diarias",
       "items": [
+        {
+          "titulo": "Una mejor cultura de ahorro pudo disparar mi superávit",
+          "texto": "Regularmente al finalizar semanas donde era estricto con mis gastos, quedaba residuo monetario que en vez de ahorrar lo tomaba para la siguiente semana y estar mas tranquilo. Pude cambirar eso con una cuenta de ahorros.",
+          "evidencia": "ch-calendario"
+        },
         {
           "titulo": "Anotar cambia lo que hago",
           "texto": "Saber que iba a escribir cada gasto me hizo pensarlo dos veces antes de comprar.",
           "evidencia": "ch-calendario"
         },
         {
+          "titulo": "Anotar de manera concreta pudo mejorar mi análisis personal",
+          "texto": "Si manejara el registro de mis cuenta de manera mas concreta y no generalizada, podría haber identificado y definido de una mejor manera cambios en mi forma de gastar.",
+          "evidencia": "ch-calendario"
+        },
+        {
+          "titulo": "Hacerlo a largo plazo puede mejorar mis finanzas personales",
+          "texto": "Si mantengo de manera habitual el registro de mis cuentas, y soy mas restrictivo en la forma en la que los registro, creo que puedo ver mejores resultados a nivel personal; como seguir una dieta, mientras mas concreto seas con las estadisticas puedes observar mejor los puntos a atacar.",
+          "evidencia": "ch-calendario"
+        },
+        {
           "titulo": "Los imprevistos son parte del plan",
-          "texto": "Los gastos atípicos no fueron errores: fueron previsibles en conjunto aunque no en fecha.",
+          "texto": "Los gastos atípicos no fueron errores, fueron previsibles en conjunto aunque no en fecha, debo de mejorar esa parte.",
           "evidencia": "lista-atipicos"
         },
         {
