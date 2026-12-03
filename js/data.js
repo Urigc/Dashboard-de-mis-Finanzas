@@ -419,33 +419,27 @@ window.DATOS = {
       "items": [
         {
           "titulo": "Una mejor cultura de ahorro pudo disparar mi superávit",
-          "texto": "Regularmente al finalizar semanas donde era estricto con mis gastos, quedaba residuo monetario que en vez de ahorrar lo tomaba para la siguiente semana y estar mas tranquilo. Pude cambirar eso con una cuenta de ahorros.",
-          "evidencia": "ch-calendario"
+          "texto": "Regularmente al finalizar semanas donde era estricto con mis gastos, quedaba residuo monetario que en vez de ahorrar lo tomaba para la siguiente semana y estar mas tranquilo. Pude cambirar eso con una cuenta de ahorros."
         },
         {
           "titulo": "Anotar cambia lo que hago",
-          "texto": "Saber que iba a escribir cada gasto me hizo pensarlo dos veces antes de comprar.",
-          "evidencia": "ch-calendario"
+          "texto": "Saber que iba a escribir cada gasto me hizo pensarlo dos veces antes de comprar."
         },
         {
           "titulo": "Anotar de manera concreta pudo mejorar mi análisis personal",
-          "texto": "Si manejara el registro de mis cuenta de manera mas concreta y no generalizada, podría haber identificado y definido de una mejor manera cambios en mi forma de gastar.",
-          "evidencia": "ch-calendario"
+          "texto": "Si manejara el registro de mis cuenta de manera mas concreta y no generalizada, podría haber identificado y definido de una mejor manera cambios en mi forma de gastar."
         },
         {
           "titulo": "Hacerlo a largo plazo puede mejorar mis finanzas personales",
-          "texto": "Si mantengo de manera habitual el registro de mis cuentas, y soy mas restrictivo en la forma en la que los registro, creo que puedo ver mejores resultados a nivel personal; como seguir una dieta, mientras mas concreto seas con las estadisticas puedes observar mejor los puntos a atacar.",
-          "evidencia": "ch-calendario"
+          "texto": "Si mantengo de manera habitual el registro de mis cuentas, y soy mas restrictivo en la forma en la que los registro, creo que puedo ver mejores resultados a nivel personal; como seguir una dieta, mientras mas concreto seas con las estadisticas puedes observar mejor los puntos a atacar."
         },
         {
           "titulo": "Los imprevistos son parte del plan",
-          "texto": "Los gastos atípicos no fueron errores, fueron previsibles en conjunto aunque no en fecha, debo de mejorar esa parte.",
-          "evidencia": "lista-atipicos"
+          "texto": "Los gastos atípicos no fueron errores, fueron previsibles en conjunto aunque no en fecha, debo de mejorar esa parte."
         },
         {
           "titulo": "Un mes bueno no compensa uno malo sin colchón",
-          "texto": "El saldo acumulado muestra que el superávit de un mes se evapora en el siguiente si no lo separo.",
-          "evidencia": "ch-saldo-acumulado"
+          "texto": "El saldo acumulado muestra que el superávit de un mes se evapora en el siguiente si no lo separo."
         }
       ]
     }
