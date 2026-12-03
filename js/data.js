@@ -355,13 +355,11 @@ window.DATOS = {
       "items": [
         {
           "titulo": "Mis gastos fijos pesan más de lo que creía",
-          "texto": "En especial el de transporte, a pesar de ser un monto menor al dia, el acumulado pesa mucho, si no tuviese beca pegaría mucho en mis ingresos.",
-          "evidencia": "kpi-peso-fijos"
+          "texto": "En especial el de transporte, a pesar de ser un monto menor al dia, el acumulado pesa mucho, si no tuviese beca pegaría mucho en mis ingresos."
         },
         {
           "titulo": "Los gastos hormiga no son tan chicos",
-          "texto": "Café, snacks y transporte pasan desapercibidos uno a uno, principalmente los snacks, sumados rivalizan con una despensa completa de por lo menos dos semanas.",
-          "evidencia": "ch-frecuencia-impacto"
+          "texto": "Café, snacks y transporte pasan desapercibidos uno a uno, principalmente los snacks, sumados rivalizan con una despensa completa de por lo menos dos semanas."
         },
         {
           "titulo": "Las comidas afuera mantienen montos altos",
@@ -369,13 +367,11 @@ window.DATOS = {
         },
         {
           "titulo": "El fin de semana es mi punto fuerte",
-          "texto": "Sábados y domingos suelen tener los gastos menores de manera regular, pues no soy mucho de salir a diferencia de otras personas.",
-          "evidencia": "ch-heatmap-dia"
+          "texto": "Sábados y domingos suelen tener los gastos menores de manera regular, pues no soy mucho de salir a diferencia de otras personas."
         },
         {
           "titulo": "Mi ingreso irregular me inquieta",
-          "texto": "Un mes con pocos ingresos se nota de inmediato en el saldo, por lo que regularmente en esos contextos suelo tener gastos variables menores o medirme mas en ello.",
-          "evidencia": "ch-saldo-acumulado"
+          "texto": "Un mes con pocos ingresos se nota de inmediato en el saldo, por lo que regularmente en esos contextos suelo tener gastos variables menores o medirme mas en ello."
         }
       ]
     },
@@ -387,29 +383,25 @@ window.DATOS = {
           "titulo": "Apartar el 10 % de cada ingreso",
           "texto": "Separarlo el mismo día en que llega, antes de pagar cualquier otra cosa como me fue enseñado en mi clase de finanzas, porque no ahorrar es de pusilánime.",
           "meta": "10 % de tasa de ahorro",
-          "plazo": "Desde noviembre",
-          "evidencia": "kpi-tasa-ahorro"
+          "plazo": "Desde noviembre"
         },
         {
           "titulo": "Tope de gasto variable diario",
           "texto": "Mantener el promedio diario por debajo del nivel de mis mejores semanas, para asi regular de una mejor manera mis gastos variables.",
           "meta": "40 pesos por día",
-          "plazo": "Próximo trimestre",
-          "evidencia": "kpi-variable-diario"
+          "plazo": "Próximo trimestre"
         },
         {
           "titulo": "Comer fuera la menor cantida de veces por semana",
           "texto": "Cambiar parte de las comidas fuera de casa por cocinar en casa, fue uno de mis gastos fuertes en variables.",
           "meta": "2 salidas por semana max",
-          "plazo": "Un mes de prueba",
-          "evidencia": "ch-mes-vs-mes"
+          "plazo": "Un mes de prueba"
         },
         {
           "titulo": "Fondo para imprevistos",
           "texto": "Reservar un monto mensual para gastos emergentes que aparecen siempre.",
           "meta": "Un mes de gastos fijos",
-          "plazo": "Seis meses",
-          "evidencia": "ch-dispersion"
+          "plazo": "Seis meses"
         }
       ]
     },
