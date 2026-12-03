@@ -363,7 +363,7 @@ window.DATOS = {
         },
         {
           "titulo": "Las comidas afuera mantienen montos altos",
-          "texto": "Al tener disponibilidad en mis ingresos, suelo tener la libertad de comer afuera, sin medir el riesgo o sin tomar en cuenta otra alternativas como llevar comida de casa y adjuntar el excedente en ahorros.",
+          "texto": "Al tener disponibilidad en mis ingresos, suelo tener la libertad de comer afuera, sin medir el riesgo o sin tomar en cuenta otra alternativas como llevar comida de casa y adjuntar el excedente en ahorros."
         },
         {
           "titulo": "El fin de semana es mi punto fuerte",
